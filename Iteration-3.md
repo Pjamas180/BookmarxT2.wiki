@@ -10,6 +10,7 @@
 * Performing some sort of compression and caching
 * Reporting Errors which make sense and are intuitive (not a 500 server error that your server gives by default)
 * Keeping track of users (analytics)
+
 ### What counts as 'Good' in Phase 3:
 * Compressing/Reducing the amount of images used - This can be done in multiple ways such as creating one single image sprite or using SVGs
 * Reducing bloat by CSS templates / JS libraries - If you are using a template like bootstrap, try and remove all the components you do not require or look for resources which give you the bare minimum that you require (Eg, look for a css file which only gives you the grid capability of bootstrap if thats all you are using). The same logic goes if you are using Javascript libraries like JQuery or others to perform very simple operations.
