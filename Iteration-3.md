@@ -7,6 +7,7 @@
  * Do we have logging for this?
 * Features - This includes all the basic features mentioned in phase 1 (ensure your sort and search works properly too). These features need to be javascript independent for phase 3. That means, if javascript is off, your server does all the work and if its on, you rely on your client for fetching and rendering data.
  * We need to find out how to make the application render when there's no JS turned on **(Dennis and someone else?)**
+* Export/Import on server side
 
 ### What counts as 'Minimum' in Phase 3:
 * Minifying your files. This includes JS, CSS and HTML.
